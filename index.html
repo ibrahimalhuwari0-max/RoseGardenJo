@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rose Garden - أجمل باقات الورود والهدايا لكل مناسبة." />
+  <title>Rose Garden | متجر الورود</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--pink:#d96f88;--deep:#713b4b;--soft:#fff1f3;--cream:#fffaf7;--ink:#30252a;--muted:#806f75;--line:#f0dfe3;--font-head:"Aref Ruqaa","Tajawal",serif;--font-body:"Tajawal",sans-serif}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:var(--font-body);background:var(--cream);color:var(--ink);line-height:1.7}
+    a{text-decoration:none;color:inherit} button{font:inherit;cursor:pointer}
+    h1,h2,h3,.logo,.eyebrow,.photo-note,footer strong{font-family:var(--font-head)}
+    .top{background:var(--deep);color:#fff;padding:8px 0;font-size:14px;overflow:hidden;white-space:nowrap}
+    .marquee{display:flex;width:max-content;direction:ltr;animation:scroll-text 28s linear infinite}
+    .marquee:hover{animation-play-state:paused}
+    .marquee span{direction:rtl;padding:0 48px}
+    @keyframes scroll-text{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    @media(prefers-reduced-motion:reduce){.marquee{animation:none}}
+    header{position:sticky;top:0;z-index:10;background:#fffdfbdf;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{max-width:1160px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{font-size:25px;font-weight:800;color:var(--deep);letter-spacing:.2px}.logo span{color:var(--pink)}
+    .links{display:flex;gap:27px;color:#5e4a51;font-size:14px}.links a:hover{color:var(--pink)}
+    .cart-btn{border:0;background:var(--soft);color:var(--deep);padding:10px 16px;border-radius:30px;font-weight:700}
+    .cart-count{background:var(--pink);color:white;border-radius:50%;padding:1px 7px;margin-right:5px}
+    .hero{max-width:1160px;margin:28px auto 70px;padding:0 22px;display:grid;grid-template-columns:1.02fr .98fr;gap:40px;align-items:center}
+    .hero-copy{padding:30px 0}.eyebrow{color:var(--pink);font-weight:700;font-size:14px}
+    h1{font-size:clamp(36px,5vw,59px);line-height:1.35;color:var(--deep);margin:13px 0 18px}
+    .hero p{color:var(--muted);line-height:2;font-size:16px;max-width:520px}
+    .actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 23px;border-radius:30px;border:1px solid var(--pink);font-weight:700;transition:.2s}
+    .primary{background:var(--pink);color:white}.primary:hover{background:var(--deep);border-color:var(--deep);transform:translateY(-2px)}
+    .secondary{color:var(--deep);background:white}.secondary:hover{background:var(--soft)}
+    .hero-photo{height:470px;border-radius:48% 48% 18px 18px;overflow:hidden;position:relative;box-shadow:0 20px 50px #713b4b20}
+    .hero-photo{background:linear-gradient(160deg,var(--soft),#ffe3e8)}
+    .hero-photo img{width:100%;height:100%;object-fit:contain;padding:28px 18px 76px}
+    .photo-note{position:absolute;bottom:20px;right:20px;background:#fffdf0ed;padding:12px 18px;border-radius:15px;color:var(--deep);font-weight:700}
+    section{max-width:1160px;margin:0 auto 76px;padding:0 22px}
+    .section-head{text-align:center;margin-bottom:30px}.section-head h2{font-size:32px;color:var(--deep);margin:4px 0}.section-head p{color:var(--muted);margin:0}
+    .filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:24px 0 30px}
+    .filter{border:1px solid var(--line);background:white;color:var(--deep);padding:8px 18px;border-radius:25px}
+    .filter.active,.filter:hover{background:var(--deep);color:white;border-color:var(--deep)}
+    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .product{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.25s}
+    .product:hover{transform:translateY(-5px);box-shadow:0 16px 35px #713b4b14}
+    .product img{width:100%;height:245px;object-fit:cover;display:block;background:var(--soft)}
+    .product-info{padding:17px}.product-info h3{margin:0 0 5px;color:var(--deep);font-size:18px}
+    .product-info p{margin:0 0 14px;color:var(--muted);font-size:13px;min-height:25px}
+    .product-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px}
+    .price{font-weight:800;color:var(--pink);font-size:17px}
+    .add{border:0;background:var(--soft);color:var(--deep);border-radius:22px;padding:8px 13px;font-weight:700}
+    .add:hover{background:var(--pink);color:white}
+    .banner{max-width:1116px;margin:0 auto 76px;background:var(--soft);border-radius:26px;padding:34px 40px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .banner h2{color:var(--deep);margin:0 0 6px}.banner p{color:var(--muted);margin:0}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:center}
+    .feature{background:white;border:1px solid var(--line);border-radius:18px;padding:24px 15px}
+    .feature .icon{font-size:29px}.feature h3{color:var(--deep);margin:8px 0 3px;font-size:17px}.feature p{color:var(--muted);font-size:13px;margin:0}
+    footer{background:#432d35;color:#fceff2;padding:35px 22px;text-align:center}
+    footer strong{font-size:22px}footer p{color:#e5cbd2;font-size:13px;margin:8px 0}
+    .overlay{position:fixed;inset:0;background:#20151b70;z-index:20;display:none}.overlay.show{display:block}
+    .cart-panel{position:fixed;top:0;left:0;height:100%;width:min(420px,92vw);background:#fffdfb;z-index:21;padding:23px;transform:translateX(-105%);transition:.3s;display:flex;flex-direction:column}
+    .cart-panel.show{transform:translateX(0)}.cart-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:13px}
+    .cart-head h2{color:var(--deep);margin:0}.close{border:0;background:var(--soft);border-radius:50%;width:36px;height:36px;color:var(--deep);font-size:20px}
+    #cartItems{flex:1;overflow:auto;padding:12px 0}.cart-item{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);gap:10px}
+    .cart-item small{display:block;color:var(--muted)}.qty{display:flex;align-items:center;gap:8px}.qty button{border:0;background:var(--soft);border-radius:50%;width:27px;height:27px;color:var(--deep)}
+    .cart-total{border-top:1px solid var(--line);padding-top:16px}.total-line{display:flex;justify-content:space-between;font-weight:800;color:var(--deep);margin-bottom:14px}
+    .checkout{width:100%;border:0;background:#238b62;color:white;padding:13px;border-radius:28px;font-weight:800}
+    .empty{text-align:center;color:var(--muted);padding:50px 10px}
+    @media(max-width:760px){.links{display:none}.hero{grid-template-columns:1fr;margin-top:10px;gap:15px}.hero-copy{padding:15px 0 0}.hero-photo{height:340px;grid-row:1}.products{grid-template-columns:repeat(2,1fr);gap:13px}.product img{height:175px}.product-info{padding:12px}.product-info h3{font-size:15px}.product-info p{font-size:12px}.add{font-size:12px;padding:7px 10px}.banner{margin:0 16px 60px;padding:25px;display:block;text-align:center}.banner .btn{margin-top:17px}.features{grid-template-columns:1fr}.section-head h2{font-size:27px}}
+    @media(max-width:420px){.products{grid-template-columns:1fr 1fr}.product img{height:145px}.price{font-size:14px}.product-bottom{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="top" aria-label="🌷 توصيل الحب والفرح لباب بيتك — اطلب باقتك اليوم">
+    <div class="marquee" aria-hidden="true">
+      <span>🌷 توصيل الحب والفرح لباب بيتك — اطلب باقتك اليوم</span>
+      <span>🌷 توصيل الحب والفرح لباب بيتك — اطلب باقتك اليوم</span>
+      <span>🌷 توصيل الحب والفرح لباب بيتك — اطلب باقتك اليوم</span>
+      <span>🌷 توصيل الحب والفرح لباب بيتك — اطلب باقتك اليوم</span>
+      <span>🌷 توصيل الحب والفرح لباب بيتك — اطلب باقتك اليوم</span>
+      <span>🌷 توصيل الحب والفرح لباب بيتك — اطلب باقتك اليوم</span>
+      <span>🌷 توصيل الحب والفرح لباب بيتك — اطلب باقتك اليوم</span>
+      <span>🌷 توصيل الحب والفرح لباب بيتك — اطلب باقتك اليوم</span>
+    </div>
+  </div>
+  <header>
+    <nav class="nav">
+      <a class="logo" href="#">Rose <span>Garden</span> 🌸</a>
+      <div class="links"><a href="#home">الرئيسية</a><a href="#products">الورود</a><a href="#why">ليش تختارنا؟</a><a href="#contact">تواصل معنا</a></div>
+      <button class="cart-btn" onclick="openCart()">🛍️ السلة <span class="cart-count" id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">كل وردة بتحكي حكاية 💗</span>
+        <h1>خلّي لحظاتك<br>تزهر بالحب</h1>
+        <p>باقات ورد مختارة بعناية لتعبّر عن أجمل المشاعر. سواء كانت مناسبة خاصة أو مجرد لفتة حلوة، إحنا بنساعدك توصل إحساسك بأجمل طريقة.</p>
+        <div class="actions"><a class="btn primary" href="#products">تسوّق الورود</a><a class="btn secondary" href="#why">اكتشف متجرنا</a></div>
+      </div>
+      <div class="hero-photo">
+        <img src="hero-flowers.png" alt="تنسيق ورد بيوني أبيض ووردي مع أوراق خضراء">
+        <div class="photo-note">ورد بيحكي اللي ما بتقوله الكلمات 🌹</div>
+      </div>
+    </div>
+
+    <section id="products">
+      <div class="section-head"><span class="eyebrow">اختار اللي بتحبه</span><h2>تشكيلتنا المميزة</h2><p>كل باقة مصممة لتكون ذكرى جميلة</p></div>
+      <div class="filters">
+        <button class="filter active" data-filter="all">الكل</button>
+        <button class="filter" data-filter="roses">ورود</button>
+        <button class="filter" data-filter="bouquets">باقات</button>
+        <button class="filter" data-filter="gifts">هدايا</button>
+      </div>
+      <div class="products" id="productsGrid"></div>
+    </section>
+
+    <div class="banner">
+      <div><h2>عندك مناسبة قريبة؟ 🌹</h2><p>خلّي الهدية تحكي عنك، واختار باقتك المفضلة.</p></div>
+      <a class="btn primary" href="#products">اختار هديتك</a>
+    </div>
+
+    <section id="why">
+      <div class="section-head"><span class="eyebrow">تجربة مليانة ورد</span><h2>ليش Rose Garden؟</h2><p>نهتم بأدق التفاصيل عشان توصل هديتك بأجمل صورة</p></div>
+      <div class="features">
+        <div class="feature"><div class="icon">🌷</div><h3>ورود مختارة</h3><p>تشكيلات جميلة بعناية واهتمام.</p></div>
+        <div class="feature"><div class="icon">🚚</div><h3>توصيل سهل</h3><p>رتّب طلبك بسهولة عبر واتساب.</p></div>
+        <div class="feature"><div class="icon">🎁</div><h3>تغليف أنيق</h3><p>لمسة جميلة تكمّل فرحة الهدية.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <strong>Rose Garden 🌸</strong>
+    <p>لأن كل مناسبة تستحق وردة.</p>
+    <p>للطلب والاستفسار: تواصل معنا عبر واتساب</p>
+    <p>© <span id="year"></span> Rose Garden — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <div class="overlay" id="overlay" onclick="closeCart()"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="سلة المشتريات">
+    <div class="cart-head"><h2>سلة مشترياتك 🛍️</h2><button class="close" onclick="closeCart()">×</button></div>
+    <div id="cartItems"><div class="empty">السلة لسه فاضية 🌸</div></div>
+    <div class="cart-total"><div class="total-line"><span>المجموع</span><span id="total">0 د.أ</span></div><button class="checkout" onclick="checkout()">إكمال الطلب عبر واتساب</button></div>
+  </aside>
+
+  <script>
+    // غيّر رقم واتساب أدناه إلى رقم المحل مع رمز الدولة، بدون + أو مسافات.
+    const WHATSAPP_NUMBER = "9627XXXXXXXX";
+    const products = [
+      {id:1,name:"باقة الورد الوردي",desc:"ورود وردية بتنسيق ناعم",price:18,category:"bouquets",img:"bouquet-pink.webp",pos:"center 62%"},
+      {id:2,name:"باقة الحب الأحمر",desc:"اختيار مثالي للمناسبات",price:22,category:"roses",img:"https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=800&q=80"},
+      {id:3,name:"زهور الربيع",desc:"ألوان مبهجة ولمسة طبيعية",price:16,category:"bouquets",img:"https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=80"},
+      {id:4,name:"باقة التوليب",desc:"أناقة بسيطة وجمال هادئ",price:20,category:"roses",img:"https://images.unsplash.com/photo-1528980748-0b6a5d6b6f4f?auto=format&fit=crop&w=800&q=80"},
+      {id:5,name:"بوكس الورد الفاخر",desc:"هدية مرتبة بتفاصيل مميزة",price:28,category:"gifts",img:"https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=800&q=80"},
+      {id:6,name:"باقة الأبيض الناعم",desc:"ورود بيضاء للمحبات الهدوء",price:19,category:"bouquets",img:"https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=800&q=80"}
+    ];
+    const cart = {};
+    const grid = document.getElementById("productsGrid");
+    function renderProducts(filter="all"){
+      grid.innerHTML = products.filter(p=>filter==="all"||p.category===filter).map(p=>`
+        <article class="product">
+          <img src="${p.img}" alt="${p.name}" loading="lazy" style="object-position:${p.pos||'center'}" onerror="this.src='https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=80'">
+          <div class="product-info"><h3>${p.name}</h3><p>${p.desc}</p><div class="product-bottom"><span class="price">${p.price} د.أ</span><button class="add" onclick="addToCart(${p.id})">+ أضف للسلة</button></div></div>
+        </article>`).join("");
+    }
+    document.querySelectorAll(".filter").forEach(btn=>btn.addEventListener("click",()=>{
+      document.querySelector(".filter.active").classList.remove("active");btn.classList.add("active");renderProducts(btn.dataset.filter);
+    }));
+    function addToCart(id){cart[id]=(cart[id]||0)+1;updateCart();openCart()}
+    function updateCart(){
+      const entries=Object.entries(cart);let count=0,total=0;
+      entries.forEach(([id,q])=>{const p=products.find(x=>x.id==id);count+=q;total+=p.price*q});
+      document.getElementById("cartCount").textContent=count;document.getElementById("total").textContent=total+" د.أ";
+      document.getElementById("cartItems").innerHTML=entries.length?entries.map(([id,q])=>{const p=products.find(x=>x.id==id);return `<div class="cart-item"><div><strong>${p.name}</strong><small>${p.price} د.أ للقطعة</small></div><div class="qty"><button onclick="changeQty(${id},-1)">−</button><b>${q}</b><button onclick="changeQty(${id},1)">+</button></div></div>`}).join(""):'<div class="empty">السلة لسه فاضية 🌸</div>';
+    }
+    function changeQty(id,delta){cart[id]=(cart[id]||0)+delta;if(cart[id]<=0)delete cart[id];updateCart()}
+    function openCart(){document.getElementById("cartPanel").classList.add("show");document.getElementById("overlay").classList.add("show")}
+    function closeCart(){document.getElementById("cartPanel").classList.remove("show");document.getElementById("overlay").classList.remove("show")}
+    function checkout(){
+      const entries=Object.entries(cart);if(!entries.length){alert("أضف منتجات للسلة أولاً");return}
+      if(WHATSAPP_NUMBER.includes("X")){alert("قبل استقبال الطلبات، عدّل رقم واتساب المحل داخل ملف index.html.");return}
+      let total=0;const lines=entries.map(([id,q])=>{const p=products.find(x=>x.id==id);total+=p.price*q;return `- ${p.name} × ${q} = ${p.price*q} د.أ`});
+      const message=`مرحباً، أريد طلب المنتجات التالية من Rose Garden:\n${lines.join("\n")}\nالمجموع: ${total} د.أ`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,"_blank");
+    }
+    document.getElementById("year").textContent=new Date().getFullYear();
+    renderProducts();
+  </script>
+</body>
+</html>
